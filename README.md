@@ -93,7 +93,3 @@ The API processes routing requests in the following order:
   "map_html": "<iframe src=...>"
 }
 ```
-
-## Contributing
-- To make modifications to the route optimization logic, refer to the spatial logic implementations located within `map_route/utils`.
-- Add unit tests for any new spatial queries or algorithm changes.
