@@ -1,0 +1,8 @@
+django>=4.0
+djangorestframework>=3.14
+pandas>=2.0
+geopandas>=0.13.0
+shapely>=2.0
+geopy>=2.4.0
+django-cors-headers>=3.13.0
+requests>=2.31.0
